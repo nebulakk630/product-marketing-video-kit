@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620">
+ <rect width="1200" height="620" fill="#f8fafc"/>
+ <g font-family="Arial" fill="#17263e">
+  <text x="68" y="93" font-size="44" font-weight="bold">Saturday workshop</text>
+  <text x="68" y="154" font-size="28">Choose a session to add to your calendar</text>
+  <rect x="60" y="210" width="1080" height="130" rx="20" fill="#e7edf5"/>
+  <rect x="60" y="370" width="1080" height="130" rx="20" fill="#b4f4ec"/>
+  <g font-size="36"><text x="102" y="288">10 AM Â· Sketching</text><text x="102" y="448">2 PM Â· Screen printing</text></g>
+  <rect x="852" y="395" width="250" height="80" rx="40" fill="#17263e"/>
+  <text x="917" y="447" fill="white" font-size="32">Add +</text>
+ </g>
+</svg>
