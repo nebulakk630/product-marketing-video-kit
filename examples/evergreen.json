@@ -1,8 +1,8 @@
 [
   {"id":"evergreen","format":"9:16","scenes":[
     {"text":"How many trays|for 18 guests?","seconds":2.5},
-    {"text":"Plan two slices each","key":"two","number":36,"unit":"slices","note":"18 guests Ã— 2 slices","seconds":3.2},
-    {"text":"Cut each tray into 12","key":"12","number":3,"unit":"trays","note":"36 slices Ã· 12 per tray","seconds":3},
+    {"text":"Plan two slices each","key":"two","number":36,"unit":"slices","note":"18 guests × 2 slices","seconds":3.2},
+    {"text":"Cut each tray into 12","key":"12","number":3,"unit":"trays","note":"36 slices ÷ 12 per tray","seconds":3},
     {"text":"Bake three trays.|Save a corner piece.","seconds":2.5}
   ]}
 ]
