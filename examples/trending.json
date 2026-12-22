@@ -1,7 +1,7 @@
 [
   {"id":"trending","format":"9:16","scenes":[
     {"text":"Festival update|What changed today?","seconds":2.4},
-    {"text":"The gates open earlier","key":"earlier","number":30,"unit":"minutes","note":"Fictional example Â· 5 PM moved to 4:30 PM","seconds":3.2},
+    {"text":"The gates open earlier","key":"earlier","number":30,"unit":"minutes","note":"Fictional example · 5 PM moved to 4:30 PM","seconds":3.2},
     {"text":"First show at 6 PM|No change","seconds":2.5},
     {"text":"Which set will|you see first?","seconds":2.4}
   ]}
