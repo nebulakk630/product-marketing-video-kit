@@ -1,0 +1,8 @@
+[
+  {"id":"feature","format":"16:9","scenes":[
+    {"text":"Introducing|Session Planner","seconds":2},
+    {"text":"Pick a workshop","key":"workshop","file":"planner.svg","seconds":2.6},
+    {"text":"Add it to your calendar","key":"calendar","file":"planner.svg","to":[640,315,550,260],"tap":[975,435],"seconds":3},
+    {"text":"Saturday at 2 PM|Screen printing","seconds":2.5}
+  ]}
+]
